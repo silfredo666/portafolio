@@ -8,8 +8,8 @@ Static portfolio (plain HTML + CSS + vanilla JS). No build step, ready for GitHu
 index.html      ← Home: Hero, About, Clients, Projects, Decks, Contact
 projects.html   ← All projects
 decks.html      ← All decks
-assets/css/styles.css   ← design tokens at the top (red #fd392c); one font family: Archivo
-assets/css/lenis.css, assets/js/lenis.min.js   ← smooth scrolling (Lenis, self-hosted)
+(styles are inline in each .html file, inside the <style> tag)
+
 assets/js/main.js       ← clock, mobile menu, smooth scroll, hero parallax, mouse trail, reveal
 assets/img/             ← logo.svg, hero.jpg, about.gif, contact-banner.gif, project-01…10, deck-01…10
 ```
@@ -20,7 +20,7 @@ assets/img/             ← logo.svg, hero.jpg, about.gif, contact-banner.gif, p
 - **Hero image**: replace `assets/img/hero.jpg` (same name).
 - **About GIF**: replace `assets/img/about.gif`. **Contact banner**: replace `assets/img/contact-banner.gif`.
 - **Logo**: replace `assets/img/logo.svg`.
-- **Red accent**: change `--red` at the top of `styles.css`.
+- **Styles / red accent**: CSS lives inside the `<style>` tag at the top of each .html file. The red is `--red`; change it in all three files.
 - **Projects / Decks**: the same cards appear in `index.html` and in `projects.html` / `decks.html`.
   To add one, copy an `<article class="card">…</article>` block in each file you want it in.
 - **Menu / footer links**: edit the `<nav>` and `<footer>` in each of the three .html files.
