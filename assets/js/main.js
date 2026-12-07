@@ -131,7 +131,7 @@ window.initDeckPreviews = () => {
     if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => { if (es[0].isIntersecting) { load(); io.disconnect(); } }, { rootMargin: '300px' }); io.observe(card); }
     card.addEventListener('pointerenter', e => {
       if (e.pointerType === 'touch') return; load(); let k = 0; clearInterval(t);
-      t = setInterval(() => { img.src = frames[k++]; if (k >= frames.length) clearInterval(t); }, Math.round(480 / frames.length));
+      t = setInterval(() => { img.src = frames[k++]; if (k >= frames.length) clearInterval(t); }, 80);
     });
     card.addEventListener('pointerleave', () => { clearInterval(t); img.src = orig; });
   });

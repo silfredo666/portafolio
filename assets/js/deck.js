@@ -1,6 +1,6 @@
 /* Immersive deck viewer — reads window.DECKS (assets/decks-data.js), page: deck.html?d=<slug> */
 (() => {
-  const D = window.DECKS || [], slug = new URLSearchParams(location.search).get('d');
+  const D = window.DECKS || [], slug = document.body.dataset.deck || new URLSearchParams(location.search).get('d');
   const deck = D.find(d => d.slug === slug && d.slides > 0);
   if (!deck) { location.replace('decks.html'); return; }
   const $ = s => document.querySelector(s), pad = n => String(n).padStart(2, '0');
@@ -8,21 +8,18 @@
   const N = deck.slides, srcs = Array.from({ length: N }, (_, i) => `assets/decks/${deck.slug}/${pad(i + 1)}.jpg`);
   const lenis = window.__lenis || null;
 
-  document.title = `${deck.title} · Silfredo Núñez`;
-  $('#dtitle').textContent = deck.title;
-  $('#ddesc').textContent = deck.desc || '';
-  const pcard = $('#pcard'), pimg = $('#p0'); pimg.src = srcs[0];
+    const pcard = $('#pcard'), pimg = $('#p0');
 
   /* three more decks */
-  $('#moregrid').innerHTML = D.filter(d => d.slug !== deck.slug).slice(0, 3).map(d =>
-    `<article class="card"${d.slides ? ` data-deck="${d.slug}"` : ''}><a class="stretch" href="${d.slides ? 'deck.html?d=' + d.slug : 'decks.html'}" aria-label="${d.title}"></a>
+  $('#moregrid').innerHTML = [...D.slice(D.indexOf(deck) + 1), ...D.slice(0, D.indexOf(deck))].slice(0, 3).map(d =>
+    `<article class="card"${d.slides ? ` data-deck="${d.slug}"` : ''}><a class="stretch" href="deck-${d.slug}.html" aria-label="${d.title}"></a>
      <div class="ph"><img src="${d.cover}" alt="${d.title} deck" loading="lazy"></div>
      <div class="meta"><span class="num">${d.num}</span><h3>${d.title}${d.tag ? ` <span>— ${d.tag}</span>` : ''}</h3></div></article>`).join('');
   window.initDeckPreviews && window.initDeckPreviews();
 
   /* build viewer */
   const imm = $('#imm'), ist = $('#ist'), trk = $('#trk'), zw = $('#zw'), glow = $('#glow'), fin = $('#fin');
-  trk.innerHTML = srcs.map((s, i) => `<div class="sl"><img src="${s}" alt="${deck.title}, slide ${i + 1}" draggable="false"${i ? ' loading="lazy"' : ''}></div>`).join('');
+  trk.innerHTML = srcs.map((s, i) => `<div class="sl"><img src="${s}" alt="${deck.title} deck, slide ${i + 1} of ${N}" draggable="false"${i ? ' loading="lazy"' : ''}></div>`).join('');
   let open = false, idx = 0, finOpen = false, armed = true, S = 1, X = 0, Y = 0;
   const t0 = performance.now();
 

@@ -31,9 +31,12 @@ Uses [FormSubmit](https://formsubmit.co) and sends to `hello@silfredo.work`.
 The first message sent triggers a one-time activation email to that address: click *Activate*.
 After that, every message lands in the inbox.
 
-## Adding a deck (viewer page)
+## Decks (one page per deck, SEO-ready)
 
-1. Put the slides in `assets/decks/<slug>/` named `01.jpg`, `02.jpg`… (about 2000 px wide, 16:9).
-   Add a `cover.jpg` and, for the hover effect, small copies (about 960 px) in `assets/decks/<slug>/p/`.
-2. In `assets/decks-data.js`, fill the entry for that deck: `slug`, `slides` (how many), `preview` (list of the small images), `desc`.
-3. Link its card with `deck.html?d=<slug>`. The deck's page is `deck.html?d=<slug>`.
+Each deck has its own page: `deck-<slug>.html` (title, description, keywords, structured data and sitemap entry are
+already inside). Slides are in `assets/decks/<slug>/01.jpg, 02.jpg…`, a `cover.jpg`, and small hover images in `p/`.
+`assets/decks-data.js` lists every deck (title, description, slide count, hover images) and feeds the cards and
+"More decks". The SEO keywords of each deck are inside its own `deck-<slug>.html` (`<meta name="keywords">`,
+JSON-LD). `sitemap.xml` and `robots.txt` assume the domain https://silfredo.work.
+To add a deck: copy an existing `deck-<slug>.html`, change the slug, texts and keywords, add its images and an entry in
+`assets/decks-data.js`, and add the page to `sitemap.xml`.

@@ -1,11 +1,10 @@
-/* One entry per deck. slides > 0 means the deck has a viewer page: deck.html?d=<slug>.
-   Slides live in assets/decks/<slug>/01.jpg … and hover thumbnails in assets/decks/<slug>/p/ */
+/* One entry per deck. Each deck has its own page: deck-<slug>.html (generated).
+   Slides: assets/decks/<slug>/01.jpg …  Hover thumbnails: assets/decks/<slug>/p/ */
 window.DECKS = [
  {
   "slug": "aventura-gastronomica",
   "num": "D01",
   "title": "Aventura Gastronómica",
-  "tag": "",
   "cover": "assets/decks/aventura-gastronomica/cover.jpg",
   "slides": 11,
   "preview": [
@@ -23,67 +22,163 @@ window.DECKS = [
   "desc": "Commercial proposal for Sony Channel’s Aventura Gastronómica 2 Colombia: the host, the audience, a YouTube playlist, social media amplification and ideas for brands to join the adventure."
  },
  {
-  "slug": "game-of-thrones",
+  "slug": "game-of-thrones-challenge",
   "num": "D02",
-  "title": "Game of Thrones",
-  "tag": "Objectives",
-  "cover": "assets/img/deck-01.jpg",
-  "slides": 0
+  "title": "Game of Thrones Challenge",
+  "cover": "assets/decks/game-of-thrones-challenge/cover.jpg",
+  "slides": 17,
+  "preview": [
+   "assets/decks/game-of-thrones-challenge/p/02.jpg",
+   "assets/decks/game-of-thrones-challenge/p/04.jpg",
+   "assets/decks/game-of-thrones-challenge/p/05.jpg",
+   "assets/decks/game-of-thrones-challenge/p/07.jpg",
+   "assets/decks/game-of-thrones-challenge/p/09.jpg",
+   "assets/decks/game-of-thrones-challenge/p/10.jpg",
+   "assets/decks/game-of-thrones-challenge/p/12.jpg",
+   "assets/decks/game-of-thrones-challenge/p/14.jpg",
+   "assets/decks/game-of-thrones-challenge/p/15.jpg",
+   "assets/decks/game-of-thrones-challenge/p/17.jpg"
+  ],
+  "desc": "A social campaign for HBO Latin America and Cinemax that brings Game of Thrones fans back to Westeros: objectives, an interactive challenge website and engagement guidelines."
  },
  {
-  "slug": "tostao",
+  "slug": "tostao-warner-bros-discovery",
   "num": "D03",
-  "title": "Tostao",
-  "tag": "Concept",
-  "cover": "assets/img/deck-02.jpg",
-  "slides": 0
+  "title": "Tostao × Warner Bros. Discovery",
+  "cover": "assets/decks/tostao-warner-bros-discovery/cover.jpg",
+  "slides": 30,
+  "preview": [
+   "assets/decks/tostao-warner-bros-discovery/p/02.jpg",
+   "assets/decks/tostao-warner-bros-discovery/p/05.jpg",
+   "assets/decks/tostao-warner-bros-discovery/p/08.jpg",
+   "assets/decks/tostao-warner-bros-discovery/p/11.jpg",
+   "assets/decks/tostao-warner-bros-discovery/p/14.jpg",
+   "assets/decks/tostao-warner-bros-discovery/p/18.jpg",
+   "assets/decks/tostao-warner-bros-discovery/p/21.jpg",
+   "assets/decks/tostao-warner-bros-discovery/p/24.jpg",
+   "assets/decks/tostao-warner-bros-discovery/p/27.jpg",
+   "assets/decks/tostao-warner-bros-discovery/p/30.jpg"
+  ],
+  "desc": "A digital concept built around coffee and real stories: a Warner Bros. Discovery partnership with Café Tostao, a local artist and a strategic execution plan from August to December."
  },
  {
-  "slug": "chanel",
+  "slug": "chanel-disney",
   "num": "D04",
-  "title": "Chanel",
-  "tag": "Integration",
-  "cover": "assets/img/deck-04.jpg",
-  "slides": 0
+  "title": "Chanel × Disney",
+  "cover": "assets/decks/chanel-disney/cover.jpg",
+  "slides": 33,
+  "preview": [
+   "assets/decks/chanel-disney/p/02.jpg",
+   "assets/decks/chanel-disney/p/05.jpg",
+   "assets/decks/chanel-disney/p/09.jpg",
+   "assets/decks/chanel-disney/p/12.jpg",
+   "assets/decks/chanel-disney/p/16.jpg",
+   "assets/decks/chanel-disney/p/19.jpg",
+   "assets/decks/chanel-disney/p/23.jpg",
+   "assets/decks/chanel-disney/p/26.jpg",
+   "assets/decks/chanel-disney/p/30.jpg",
+   "assets/decks/chanel-disney/p/33.jpg"
+  ],
+  "desc": "A branded-content proposal to bring Chanel fragrances, from N°5 to Bleu de Chanel, into the Disney channels: Star Channel, Cinecanal, National Geographic and ESPN."
  },
  {
-  "slug": "jeep",
+  "slug": "jeep-national-geographic",
   "num": "D05",
-  "title": "Jeep",
-  "tag": "Campaign",
-  "cover": "assets/img/deck-05.jpg",
-  "slides": 0
+  "title": "Jeep × National Geographic",
+  "cover": "assets/decks/jeep-national-geographic/cover.jpg",
+  "slides": 17,
+  "preview": [
+   "assets/decks/jeep-national-geographic/p/02.jpg",
+   "assets/decks/jeep-national-geographic/p/04.jpg",
+   "assets/decks/jeep-national-geographic/p/05.jpg",
+   "assets/decks/jeep-national-geographic/p/07.jpg",
+   "assets/decks/jeep-national-geographic/p/09.jpg",
+   "assets/decks/jeep-national-geographic/p/10.jpg",
+   "assets/decks/jeep-national-geographic/p/12.jpg",
+   "assets/decks/jeep-national-geographic/p/14.jpg",
+   "assets/decks/jeep-national-geographic/p/15.jpg",
+   "assets/decks/jeep-national-geographic/p/17.jpg"
+  ],
+  "desc": "Jeep and National Geographic present Íconos, an adventure through time: a content campaign with a geologist, a paleontologist and a conservationist built around the Jeep legacy."
  },
  {
-  "slug": "unmeat",
+  "slug": "tren-maya-warner-bros-discovery",
   "num": "D06",
-  "title": "Unmeat",
-  "tag": "Year plan",
-  "cover": "assets/img/deck-06.jpg",
-  "slides": 0
+  "title": "Tren Maya × Warner Bros. Discovery",
+  "cover": "assets/decks/tren-maya-warner-bros-discovery/cover.jpg",
+  "slides": 27,
+  "preview": [
+   "assets/decks/tren-maya-warner-bros-discovery/p/02.jpg",
+   "assets/decks/tren-maya-warner-bros-discovery/p/05.jpg",
+   "assets/decks/tren-maya-warner-bros-discovery/p/08.jpg",
+   "assets/decks/tren-maya-warner-bros-discovery/p/10.jpg",
+   "assets/decks/tren-maya-warner-bros-discovery/p/13.jpg",
+   "assets/decks/tren-maya-warner-bros-discovery/p/16.jpg",
+   "assets/decks/tren-maya-warner-bros-discovery/p/19.jpg",
+   "assets/decks/tren-maya-warner-bros-discovery/p/21.jpg",
+   "assets/decks/tren-maya-warner-bros-discovery/p/24.jpg",
+   "assets/decks/tren-maya-warner-bros-discovery/p/27.jpg"
+  ],
+  "desc": "Warner Bros. Discovery brings the Tren Maya to Max: a two-stage content strategy with liquid and snackable formats, built around Mexico’s mega-constructions and culture."
  },
  {
-  "slug": "tren-maya",
+  "slug": "carolina-herrera-rabanne",
   "num": "D07",
-  "title": "Tren Maya",
-  "tag": "Influencers",
-  "cover": "assets/img/deck-07.jpg",
-  "slides": 0
+  "title": "Carolina Herrera × Rabanne",
+  "cover": "assets/decks/carolina-herrera-rabanne/cover.jpg",
+  "slides": 23,
+  "preview": [
+   "assets/decks/carolina-herrera-rabanne/p/02.jpg",
+   "assets/decks/carolina-herrera-rabanne/p/04.jpg",
+   "assets/decks/carolina-herrera-rabanne/p/07.jpg",
+   "assets/decks/carolina-herrera-rabanne/p/09.jpg",
+   "assets/decks/carolina-herrera-rabanne/p/11.jpg",
+   "assets/decks/carolina-herrera-rabanne/p/14.jpg",
+   "assets/decks/carolina-herrera-rabanne/p/16.jpg",
+   "assets/decks/carolina-herrera-rabanne/p/18.jpg",
+   "assets/decks/carolina-herrera-rabanne/p/21.jpg",
+   "assets/decks/carolina-herrera-rabanne/p/23.jpg"
+  ],
+  "desc": "Branded-content ideas for Carolina Herrera and Rabanne with Disney talent and channels, built around three worlds: fashion, art and entertainment."
  },
  {
-  "slug": "oscars-2025",
+  "slug": "la-furia-somos",
   "num": "D08",
-  "title": "Oscars 2025",
-  "tag": "Commercials",
-  "cover": "assets/img/deck-08.jpg",
-  "slides": 0
+  "title": "La Furia Somos",
+  "cover": "assets/decks/la-furia-somos/cover.jpg",
+  "slides": 13,
+  "preview": [
+   "assets/decks/la-furia-somos/p/02.jpg",
+   "assets/decks/la-furia-somos/p/03.jpg",
+   "assets/decks/la-furia-somos/p/04.jpg",
+   "assets/decks/la-furia-somos/p/06.jpg",
+   "assets/decks/la-furia-somos/p/07.jpg",
+   "assets/decks/la-furia-somos/p/08.jpg",
+   "assets/decks/la-furia-somos/p/09.jpg",
+   "assets/decks/la-furia-somos/p/11.jpg",
+   "assets/decks/la-furia-somos/p/12.jpg",
+   "assets/decks/la-furia-somos/p/13.jpg"
+  ],
+  "desc": "Concept deck for La Furia Somos, a documentary series by Rockanfella: synopsis, episode structure and a branding and merchandising line."
  },
  {
-  "slug": "superman-legacy",
+  "slug": "rockanfella-credentials",
   "num": "D09",
-  "title": "Superman Legacy",
-  "tag": "Activation",
-  "cover": "assets/img/deck-09.jpg",
-  "slides": 0
+  "title": "Rockanfella Credentials",
+  "cover": "assets/decks/rockanfella-credentials/cover.jpg",
+  "slides": 13,
+  "preview": [
+   "assets/decks/rockanfella-credentials/p/02.jpg",
+   "assets/decks/rockanfella-credentials/p/03.jpg",
+   "assets/decks/rockanfella-credentials/p/04.jpg",
+   "assets/decks/rockanfella-credentials/p/06.jpg",
+   "assets/decks/rockanfella-credentials/p/07.jpg",
+   "assets/decks/rockanfella-credentials/p/08.jpg",
+   "assets/decks/rockanfella-credentials/p/09.jpg",
+   "assets/decks/rockanfella-credentials/p/11.jpg",
+   "assets/decks/rockanfella-credentials/p/12.jpg",
+   "assets/decks/rockanfella-credentials/p/13.jpg"
+  ],
+  "desc": "Credentials for Rockanfella, a production studio with crews in the USA and México creating TV, advertising and digital content with broadcast quality."
  }
 ];
