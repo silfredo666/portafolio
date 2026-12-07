@@ -9,7 +9,7 @@
   const lenis = window.__lenis || null;
 
   document.title = `${deck.title} — ${deck.tag} · Silfredo Núñez`;
-  $('#dtitle').innerHTML = `${deck.title}: <span class="red">${deck.tag}</span>`;
+  $('#dtitle').textContent = deck.headline || deck.title;
   $('#ddesc').textContent = deck.desc || '';
   const pcard = $('#pcard'), pimg = $('#p0'); pimg.src = srcs[0];
 

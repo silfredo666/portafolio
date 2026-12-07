@@ -20,7 +20,8 @@ window.DECKS = [
    "assets/decks/aventura-gastronomica/p/10.jpg",
    "assets/decks/aventura-gastronomica/p/11.jpg"
   ],
-  "desc": "Added-value proposal for Sony Channel’s Aventura Gastronómica 2 Colombia. Scroll to step inside, then move through it slide by slide."
+  "headline": "Brand manual for a garden where every detail is cut with care.",
+  "desc": "El Edén, Beauty & Lounge Barber. Deck viewer test: scroll down to move through the slides, click any slide to zoom in."
  },
  {
   "slug": "game-of-thrones",

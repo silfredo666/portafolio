@@ -9,7 +9,9 @@
   <meta property="og:description" content="Deck presentation">
   <meta property="og:image" content="assets/img/hero.jpg">
   <meta name="theme-color" content="#fd392c">
-  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300..900&display=swap" rel="stylesheet">
@@ -248,7 +250,6 @@ button,input,select,textarea{font:inherit;color:inherit}
 .pcard img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
 .pcard:hover img{transform:scale(1.015)}
 .pcard.gone{visibility:hidden}
-.pcard span{position:absolute;right:16px;bottom:16px;padding:8px 14px;font-size:13px;font-weight:600;background:rgba(241,242,242,.85);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .more{padding:clamp(80px,10vw,150px) 0 clamp(80px,10vw,140px)}
 .more .grid{margin-top:32px}
 
@@ -289,6 +290,8 @@ button,input,select,textarea{font:inherit;color:inherit}
 .gb:hover::after{transform:scaleX(1)}
 @media (max-width:700px){.dscroll{display:none}.ist{cursor:default}}
 @media (prefers-reduced-motion:reduce){.ist,.trk,.imm-bg,.fin{transition-duration:.01s}.dscroll i{animation:none}}
+.disc{margin-top:18px;max-width:70ch;font-size:12px;line-height:1.5;color:#6b6f70}
+.disc--w{margin-top:18px;max-width:52ch;color:rgba(255,255,255,.7)}
 
   </style>
 </head>
@@ -322,8 +325,9 @@ button,input,select,textarea{font:inherit;color:inherit}
 <!-- ============ FRAMED PRESENTATION (expands to full screen) ============ -->
 <section class="player" id="player">
   <figure class="pcard" id="pcard" tabindex="0" role="button" aria-label="Open the presentation full screen">
-    <img id="p0" alt="Deck cover slide"><span>Click to open</span>
+    <img id="p0" alt="Deck cover slide">
   </figure>
+  <p class="disc">This project is displayed for portfolio purposes only. All intellectual property rights belong to their respective owners.</p>
 </section>
 
 <!-- ============ MORE DECKS ============ -->
@@ -351,6 +355,7 @@ button,input,select,textarea{font:inherit;color:inherit}
       <span class="lg lg--w" aria-hidden="true"></span>
     </div>
     <button class="gb" id="gb">Go Back</button>
+    <p class="disc disc--w">This project is displayed for portfolio purposes only. All intellectual property rights belong to their respective owners.</p>
   </div>
 </div>
 
