@@ -29,17 +29,45 @@
     }));
   }
 
-  /* ---- Sticky hero image: grows to full-bleed while scrolling ---- */
-  const sticky = document.querySelector('[data-sticky]');
+  /* ---- Smooth scrolling (Lenis) ---- */
+  let lenis = null;
+  if (!reduceMotion && typeof Lenis !== 'undefined') {
+    lenis = new Lenis({ lerp: 0.085, wheelMultiplier: 0.9, smoothWheel: true });
+    const raf = t => { lenis.raf(t); requestAnimationFrame(raf); };
+    requestAnimationFrame(raf);
+    doc.classList.add('lenis', 'lenis-smooth');
+  }
+  window.__lenis = lenis;
+  const NAV_H = 68;
+  const goTo = (hash, immediate) => {
+    const el = hash && hash.length > 1 ? document.querySelector(hash) : null;
+    if (!el) return false;
+    if (lenis) lenis.scrollTo(el, { offset: -NAV_H + 1, immediate: !!immediate, duration: 1.3 });
+    else el.scrollIntoView({ behavior: immediate ? 'auto' : 'smooth' });
+    return true;
+  };
+  // in-page anchors (#about, #contact, #top...) glide instead of jumping
+  document.querySelectorAll('a[href^="#"], a[href^="index.html#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const href = a.getAttribute('href');
+      const hash = href.slice(href.indexOf('#'));
+      const onHome = !!document.getElementById('about');
+      if (href.startsWith('index.html#') && !onHome) return;   // let the browser change page
+      if (hash === '#top') { e.preventDefault(); lenis ? lenis.scrollTo(0, { duration: 1.3 }) : window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+      if (goTo(hash)) e.preventDefault();
+    });
+  });
+  // arriving from another page with a hash (e.g. projects.html → index.html#contact)
+  window.addEventListener('load', () => { if (location.hash) setTimeout(() => goTo(location.hash, true), 60); });
+
+  /* ---- Hero image: starts inset, stretches to full width as you scroll ---- */
   const frame = document.querySelector('[data-frame]');
-  if (sticky && frame && !reduceMotion) {
+  if (frame) {
     let ticking = false;
     const update = () => {
       ticking = false;
-      if (!isDesktop() && window.innerWidth < 900) { frame.style.setProperty('--p', 1); return; }
-      const r = sticky.getBoundingClientRect();
-      const travel = Math.max(1, r.height - window.innerHeight * 0.6);
-      const p = Math.min(1, Math.max(0, (window.innerHeight * 0.35 - r.top) / travel * 1.6));
+      if (reduceMotion || window.innerWidth < 900) { frame.style.setProperty('--p', 1); return; }
+      const p = Math.min(1, Math.max(0, window.scrollY / (window.innerHeight * 0.5)));
       frame.style.setProperty('--p', p.toFixed(3));
     };
     const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
@@ -90,3 +118,22 @@
     items.forEach(el => el.classList.add('in'));
   }
 })();
+
+/* ---- Deck thumbnails: hover flips quickly through the slides (≈0.5s) ---- */
+window.initDeckPreviews = () => {
+  const D = window.DECKS || [];
+  document.querySelectorAll('.card[data-deck]:not([data-pv])').forEach(card => {
+    card.dataset.pv = 1;
+    const d = D.find(x => x.slug === card.dataset.deck), img = card.querySelector('.ph img');
+    if (!d || !d.preview || !img) return;
+    const orig = img.getAttribute('src'), frames = d.preview; let t = null, loaded = false;
+    const load = () => { if (loaded) return; loaded = true; frames.forEach(f => { new Image().src = f; }); };
+    if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => { if (es[0].isIntersecting) { load(); io.disconnect(); } }, { rootMargin: '300px' }); io.observe(card); }
+    card.addEventListener('pointerenter', e => {
+      if (e.pointerType === 'touch') return; load(); let k = 0; clearInterval(t);
+      t = setInterval(() => { img.src = frames[k++]; if (k >= frames.length) clearInterval(t); }, Math.round(480 / frames.length));
+    });
+    card.addEventListener('pointerleave', () => { clearInterval(t); img.src = orig; });
+  });
+};
+window.initDeckPreviews();
