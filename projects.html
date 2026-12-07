@@ -230,6 +230,12 @@ button,input,select,textarea{font:inherit;color:inherit}
   .hero-frame{clip-path:none}
 }
 
+/* ---------- Deck cards: whole card is a link ---------- */
+.card{position:relative}
+.stretch{position:absolute;inset:0;z-index:2}
+.card[data-deck]{cursor:pointer}
+.card[data-deck] .ph img{transition:transform .9s var(--ease)}
+
   </style>
 </head>
 <body>
@@ -304,6 +310,7 @@ button,input,select,textarea{font:inherit;color:inherit}
   </div>
 </footer>
 
+<script src="assets/decks-data.js?v=5"></script>
 <script src="assets/js/lenis.min.js?v=4"></script>
 <script src="assets/js/main.js?v=4" defer></script>
 </body>

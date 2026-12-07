@@ -30,3 +30,10 @@ assets/img/             ← logo.svg, hero.jpg, about.gif, contact-banner.gif, p
 Uses [FormSubmit](https://formsubmit.co) and sends to `hello@silfredo.work`.
 The first message sent triggers a one-time activation email to that address: click *Activate*.
 After that, every message lands in the inbox.
+
+## Adding a deck (viewer page)
+
+1. Put the slides in `assets/decks/<slug>/` named `01.jpg`, `02.jpg`… (about 2000 px wide, 16:9).
+   Add a `cover.jpg` and, for the hover effect, small copies (about 960 px) in `assets/decks/<slug>/p/`.
+2. In `assets/decks-data.js`, fill the entry for that deck: `slug`, `slides` (how many), `preview` (list of the small images), `desc`.
+3. Link its card with `deck.html?d=<slug>`. The deck's page is `deck.html?d=<slug>`.

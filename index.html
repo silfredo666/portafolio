@@ -230,6 +230,12 @@ button,input,select,textarea{font:inherit;color:inherit}
   .hero-frame{clip-path:none}
 }
 
+/* ---------- Deck cards: whole card is a link ---------- */
+.card{position:relative}
+.stretch{position:absolute;inset:0;z-index:2}
+.card[data-deck]{cursor:pointer}
+.card[data-deck] .ph img{transition:transform .9s var(--ease)}
+
   </style>
 </head>
 <body>
@@ -349,12 +355,12 @@ button,input,select,textarea{font:inherit;color:inherit}
     </div>
   </div>
   <div class="grid grid--3 wrap">
+    <article class="card card--wide reveal" data-deck="aventura-gastronomica"><a class="stretch" href="deck.html?d=aventura-gastronomica" aria-label="Open the Aventura Gastronómica deck"></a><div class="ph"><img src="assets/decks/aventura-gastronomica/cover.jpg" alt="Aventura Gastronómica deck — added value" loading="lazy"></div>
+      <div class="meta"><span class="num">D01</span><h3>Aventura Gastronómica <span>— Added value</span></h3></div></article>
     <article class="card reveal"><div class="ph"><img src="assets/img/deck-01.jpg" alt="Game of Thrones deck — objectives slide" loading="lazy"></div>
-      <div class="meta"><span class="num">D01</span><h3>Game of Thrones <span>— Objectives</span></h3></div></article>
+      <div class="meta"><span class="num">D02</span><h3>Game of Thrones <span>— Objectives</span></h3></div></article>
     <article class="card reveal"><div class="ph"><img src="assets/img/deck-02.jpg" alt="Tostao deck — El Recolector de Historias" loading="lazy"></div>
-      <div class="meta"><span class="num">D02</span><h3>Tostao <span>— Concept</span></h3></div></article>
-    <article class="card reveal"><div class="ph"><img src="assets/img/deck-03.jpg" alt="Aventura Gastronómica deck — added value" loading="lazy"></div>
-      <div class="meta"><span class="num">D03</span><h3>Aventura Gastronómica <span>— Added value</span></h3></div></article>
+      <div class="meta"><span class="num">D03</span><h3>Tostao <span>— Concept</span></h3></div></article>
     <article class="card reveal"><div class="ph"><img src="assets/img/deck-04.jpg" alt="Chanel deck slide" loading="lazy"></div>
       <div class="meta"><span class="num">D04</span><h3>Chanel <span>— Integration</span></h3></div></article>
     <article class="card reveal"><div class="ph"><img src="assets/img/deck-05.jpg" alt="Jeep + National Geographic deck slide" loading="lazy"></div>
@@ -437,6 +443,7 @@ button,input,select,textarea{font:inherit;color:inherit}
   </div>
 </footer>
 
+<script src="assets/decks-data.js?v=5"></script>
 <script src="assets/js/lenis.min.js?v=4"></script>
 <script src="assets/js/main.js?v=4" defer></script>
 </body>
