@@ -5,7 +5,7 @@ window.DECKS = [
   "slug": "aventura-gastronomica",
   "num": "D01",
   "title": "Aventura Gastronómica",
-  "tag": "Added value",
+  "tag": "",
   "cover": "assets/decks/aventura-gastronomica/cover.jpg",
   "slides": 11,
   "preview": [
@@ -20,8 +20,7 @@ window.DECKS = [
    "assets/decks/aventura-gastronomica/p/10.jpg",
    "assets/decks/aventura-gastronomica/p/11.jpg"
   ],
-  "headline": "Brand manual for a garden where every detail is cut with care.",
-  "desc": "El Edén, Beauty & Lounge Barber. Deck viewer test: scroll down to move through the slides, click any slide to zoom in."
+  "desc": "Commercial proposal for Sony Channel’s Aventura Gastronómica 2 Colombia: the host, the audience, a YouTube playlist, social media amplification and ideas for brands to join the adventure."
  },
  {
   "slug": "game-of-thrones",

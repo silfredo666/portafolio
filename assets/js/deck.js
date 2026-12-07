@@ -8,8 +8,8 @@
   const N = deck.slides, srcs = Array.from({ length: N }, (_, i) => `assets/decks/${deck.slug}/${pad(i + 1)}.jpg`);
   const lenis = window.__lenis || null;
 
-  document.title = `${deck.title} — ${deck.tag} · Silfredo Núñez`;
-  $('#dtitle').textContent = deck.headline || deck.title;
+  document.title = `${deck.title} · Silfredo Núñez`;
+  $('#dtitle').textContent = deck.title;
   $('#ddesc').textContent = deck.desc || '';
   const pcard = $('#pcard'), pimg = $('#p0'); pimg.src = srcs[0];
 
@@ -17,7 +17,7 @@
   $('#moregrid').innerHTML = D.filter(d => d.slug !== deck.slug).slice(0, 3).map(d =>
     `<article class="card"${d.slides ? ` data-deck="${d.slug}"` : ''}><a class="stretch" href="${d.slides ? 'deck.html?d=' + d.slug : 'decks.html'}" aria-label="${d.title}"></a>
      <div class="ph"><img src="${d.cover}" alt="${d.title} deck" loading="lazy"></div>
-     <div class="meta"><span class="num">${d.num}</span><h3>${d.title} <span>— ${d.tag}</span></h3></div></article>`).join('');
+     <div class="meta"><span class="num">${d.num}</span><h3>${d.title}${d.tag ? ` <span>— ${d.tag}</span>` : ''}</h3></div></article>`).join('');
   window.initDeckPreviews && window.initDeckPreviews();
 
   /* build viewer */
