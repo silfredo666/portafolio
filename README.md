@@ -40,3 +40,11 @@ already inside). Slides are in `assets/decks/<slug>/01.jpg, 02.jpg…`, a `cover
 JSON-LD). `sitemap.xml` and `robots.txt` assume the domain https://silfredo.work.
 To add a deck: copy an existing `deck-<slug>.html`, change the slug, texts and keywords, add its images and an entry in
 `assets/decks-data.js`, and add the page to `sitemap.xml`.
+
+## Projects
+
+Each project has a page `project-<slug>.html` and its images in `assets/projects/<slug>/` (01.jpg…, `cover.jpg`, and small
+`t/` images for the Home mouse trail). `assets/projects-data.js` lists every project with a `date`: the Projects page, the
+Home list and the Home mouse trail are all ordered by that date, newest first, so a new project shows up first by itself.
+To add one: add its images, an entry in `assets/projects-data.js` with its date, and its page (copy an existing
+`project-<slug>.html`); add the page to `sitemap.xml`.

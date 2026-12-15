@@ -80,7 +80,8 @@
   const area = document.querySelector('[data-trail-area]');
   const layer = document.querySelector('[data-trail]');
   if (area && layer && !reduceMotion) {
-    const srcs = (layer.dataset.images || '').split(',').map(s => s.trim()).filter(Boolean);
+    // newest project first: images come from assets/projects-data.js, sorted by date (descending)
+    const srcs = (window.PROJECTS || []).slice().sort((a, b) => String(b.date).localeCompare(String(a.date))).flatMap(p => p.trail || []);
     srcs.forEach(src => { const i = new Image(); i.src = src; });   // preload
     let idx = 0, last = null;
     const GAP = 110;      // px the cursor must travel before the next image appears
