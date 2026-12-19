@@ -138,3 +138,36 @@ window.initDeckPreviews = () => {
   });
 };
 window.initDeckPreviews();
+
+/* ---- Contact form: sends without leaving the page and shows a popup ---- */
+(() => {
+  const form = document.querySelector('.form'), modal = document.getElementById('fm');
+  if (!form || !modal) return;
+  const T = document.getElementById('fm-t'), P = document.getElementById('fm-p'), btn = form.querySelector('.send');
+  const MAIL = 'hello@silfredo.work';
+  let lastFocus = null;
+  const open = (title, html) => {
+    T.innerHTML = title; P.innerHTML = html; lastFocus = document.activeElement;
+    modal.classList.add('open'); document.documentElement.style.overflow = 'hidden'; window.__lenis && window.__lenis.stop();
+    modal.querySelector('.fm-btn').focus({ preventScroll: true });
+  };
+  const close = () => { modal.classList.remove('open'); document.documentElement.style.overflow = ''; window.__lenis && window.__lenis.start(); lastFocus && lastFocus.focus({ preventScroll: true }); };
+  modal.addEventListener('click', e => { if (e.target === modal || e.target.closest('.fm-x, .fm-btn')) close(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && modal.classList.contains('open')) close(); });
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    if (!form.reportValidity()) return;
+    const label = btn.textContent; btn.disabled = true; btn.textContent = 'Sending…';
+    try {
+      const res = await fetch(`https://formsubmit.co/ajax/${MAIL}`, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
+      const data = await res.json().catch(() => ({}));
+      const ok = res.ok && String(data.success) === 'true';
+      if (ok) { form.reset(); open('Message <span class="red">sent.</span>', 'Thanks for reaching out. I’ll get back to you within 24–48 hours.'); }
+      else if (/activat/i.test(data.message || '')) open('One last <span class="red">step.</span>', `This form needs a one-time activation. Check the inbox of ${MAIL} and click “Activate Form”.`);
+      else throw new Error(data.message || res.status);
+    } catch (err) {
+      open('Something went <span class="red">wrong.</span>', `Your message didn’t go through. Please write to me directly at <a href="mailto:${MAIL}">${MAIL}</a>.`);
+    } finally { btn.disabled = false; btn.textContent = label; }
+  });
+})();

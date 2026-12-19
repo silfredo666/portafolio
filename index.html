@@ -241,6 +241,22 @@ button,input,select,textarea{font:inherit;color:inherit}
 .card[data-deck]{cursor:pointer}
 .card[data-deck] .ph img{transition:transform .9s var(--ease)}
 
+/* ---------- Form popup ---------- */
+.fm{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:20px;background:rgba(10,10,10,.55);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+.fm.open{opacity:1;visibility:visible}
+.fm-card{position:relative;width:min(520px,100%);background:var(--paper);color:var(--ink);padding:clamp(28px,4vw,44px);transform:translateY(18px) scale(.98);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.fm.open .fm-card{transform:none}
+.fm-mark{width:44px;height:44px;margin-bottom:28px}
+.fm-card h3{font-weight:400;font-size:clamp(30px,4vw,44px);line-height:1.02;letter-spacing:-.035em}
+.fm-card p{margin-top:14px;font-size:15px;line-height:1.55;color:#3a3d3e}
+.fm-card p a{text-decoration:underline;text-underline-offset:3px}
+.fm-btn{margin-top:28px;display:inline-block;background:var(--red);color:#fff;padding:14px 26px;font-size:14px;font-weight:600;cursor:pointer;border:0;transition:opacity .2s}
+.fm-btn:hover{opacity:.88}
+.fm-x{position:absolute;top:14px;right:14px;width:40px;height:40px;display:grid;place-items:center;background:none;border:0;cursor:pointer;color:var(--ink);transition:color .25s,transform .45s cubic-bezier(.3,1.5,.4,1)}
+.fm-x:hover{color:var(--red);transform:rotate(90deg)}
+.send[disabled]{opacity:.6;cursor:wait}
+@media (prefers-reduced-motion:reduce){.fm,.fm-card{transition-duration:.01s}}
+
   </style>
 </head>
 <body>
@@ -323,7 +339,9 @@ button,input,select,textarea{font:inherit;color:inherit}
     </div>
   </div>
   <div class="grid wrap">
-    <article class="card card--wide reveal"><a class="stretch" href="project-harsus-estudio-de-tatuaje.html" aria-label="Open the Harsus _ Estudio de Tatuaje project"></a><div class="ph"><img src="assets/projects/harsus-estudio-de-tatuaje/cover.jpg" alt="Harsus _ Estudio de Tatuaje — Branding project" loading="lazy"></div>
+    <article class="card card--wide reveal"><a class="stretch" href="project-vanillin-supreme-off-the-record.html" aria-label="Open the Vanillin Supreme _ Off the Record project"></a><div class="ph"><img src="assets/projects/vanillin-supreme-off-the-record/cover.jpg" alt="Vanillin Supreme _ Off the Record — Campaign project" loading="lazy"></div>
+      <div class="meta"><span class="num">002</span><h3>Vanillin Supreme _ Off the Record</h3><span class="cap kind">Campaign</span></div></article>
+    <article class="card reveal"><a class="stretch" href="project-harsus-estudio-de-tatuaje.html" aria-label="Open the Harsus _ Estudio de Tatuaje project"></a><div class="ph"><img src="assets/projects/harsus-estudio-de-tatuaje/cover.jpg" alt="Harsus _ Estudio de Tatuaje — Branding project" loading="lazy"></div>
       <div class="meta"><span class="num">001</span><h3>Harsus _ Estudio de Tatuaje</h3><span class="cap kind">Branding</span></div></article>
   </div>
 </section>
@@ -426,25 +444,21 @@ button,input,select,textarea{font:inherit;color:inherit}
       </div>
 
       <!-- Sends to the email below via FormSubmit (no backend needed on GitHub Pages). -->
-      <form class="form" action="https://formsubmit.co/hello@silfredo.work" method="POST">
+      <form class="form" id="contact-form" action="https://formsubmit.co/hello@silfredo.work" method="POST">
         <input type="hidden" name="_subject" value="New project inquiry — silfredo.work">
         <input type="hidden" name="_template" value="table">
         <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
-        <div class="field"><label for="f-name">Name*</label><input id="f-name" name="name" required placeholder="What should I call you?"></div>
+        <div class="field field--full"><label for="f-name">Name*</label><input id="f-name" name="name" required placeholder="What should I call you?"></div>
+        <div class="field"><label for="f-email">Email*</label><input id="f-email" type="email" name="email" required placeholder="Where can I reach you?"></div>
+        <div class="field"><label for="f-wa">WhatsApp number</label><input id="f-wa" type="tel" name="whatsapp" placeholder="If that’s your thing"></div>
         <div class="field"><label for="f-service">Services*</label>
           <select id="f-service" name="service" required>
             <option value="" disabled selected>Select…</option>
-            <option>Social Media Campaing</option>
+            <option>Social Media Campaign</option>
             <option>Branding</option>
             <option>Deck Presentation</option>
           </select></div>
-        <div class="field"><label for="f-email">Email*</label><input id="f-email" type="email" name="email" required placeholder="Where can I reach you?"></div>
-        <div class="field"><label for="f-budget">Budget*</label>
-          <select id="f-budget" name="budget" required>
-            <option value="" disabled selected>Select…</option>
-            <option>&lt; $2K</option><option>$2K – $5K</option><option>$5K – $10K</option><option>&gt; $10K</option>
-          </select></div>
-        <div class="field"><label for="f-wa">WhatsApp number</label><input id="f-wa" type="tel" name="whatsapp" placeholder="+57 300 000 0000"></div>
+        <div class="field"><label for="f-budget">Budget*</label><input id="f-budget" name="budget" required placeholder="What’s your budget?"></div>
         <div class="field field--full"><label for="f-msg">Tell me about your project*</label><textarea id="f-msg" name="message" rows="4" required placeholder="What's on your mind?"></textarea></div>
         <button class="send field--full" type="submit">Send</button>
         <p class="form-note field--full"><strong>I'll be in touch within 24–48 hours.</strong><br>Your information will be used solely to follow up on your inquiry.</p>
@@ -452,6 +466,17 @@ button,input,select,textarea{font:inherit;color:inherit}
     </div>
   </div>
 </section>
+
+<!-- ============ FORM POPUP ============ -->
+<div class="fm" id="fm" role="dialog" aria-modal="true" aria-labelledby="fm-t">
+  <div class="fm-card">
+    <button class="fm-x" aria-label="Close"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 3L21 21M21 3L3 21" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+    <img class="fm-mark" src="assets/img/favicon.svg" alt="" width="44" height="44">
+    <h3 id="fm-t"></h3>
+    <p id="fm-p"></p>
+    <button class="fm-btn" type="button">Close</button>
+  </div>
+</div>
 
 <!-- ============ FOOTER ============ -->
 <footer class="foot">
