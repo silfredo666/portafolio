@@ -1,17 +1,23 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-root="../">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Decks — Silfredo Núñez</title>
-  <meta name="description" content="Yes, I still do decks. And they still eat. A peek inside: objectives, concepts, talent, formats and activations, slide by slide.">
-  <meta property="og:title" content="Decks — Silfredo Núñez">
-  <meta property="og:description" content="Yes, I still do decks. And they still eat. A peek inside: objectives, concepts, talent, formats and activations, slide by slide.">
-  <meta property="og:image" content="assets/img/hero.jpg">
+  <title>Harsus _ Estudio de Tatuaje · Branding by Silfredo Núñez</title>
+  <meta name="description" content="Branding case study: Harsus, a tattoo studio identity inspired by Japanese Okina masks. Logo, mask emblem, red and black palette, stationery, posters and studio objects.">
+  <meta property="og:title" content="Harsus _ Estudio de Tatuaje · Branding by Silfredo Núñez">
+  <meta property="og:description" content="Branding case study: Harsus, a tattoo studio identity inspired by Japanese Okina masks. Logo, mask emblem, red and black palette, stationery, posters and studio objects.">
+  <meta property="og:image" content="https://silfredo.work/assets/projects/harsus-estudio-de-tatuaje/cover.jpg">
   <meta name="theme-color" content="#fd392c">
-  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
-  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <meta name="keywords" content="Harsus, estudio de tatuaje, tattoo studio branding, identidad visual, branding Colombia, branding Bogotá, logo estudio de tatuajes, máscaras Okina, irezumi, diseño de marca, papelería, packaging, diseñador de marca Bogotá">
+  <meta name="author" content="Silfredo Núñez">
+  <link rel="canonical" href="https://silfredo.work/projects/harsus-estudio-de-tatuaje.html">
+  <meta property="og:type" content="article"><meta property="og:url" content="https://silfredo.work/projects/harsus-estudio-de-tatuaje.html">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://silfredo.work/assets/projects/harsus-estudio-de-tatuaje/cover.jpg">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Harsus _ Estudio de Tatuaje", "genre": "Branding", "description": "Branding case study: Harsus, a tattoo studio identity inspired by Japanese Okina masks. Logo, mask emblem, red and black palette, stationery, posters and studio objects.", "keywords": "Harsus, estudio de tatuaje, tattoo studio branding, identidad visual, branding Colombia, branding Bogotá, logo estudio de tatuajes, máscaras Okina, irezumi, diseño de marca, papelería, packaging, diseñador de marca Bogotá", "image": "https://silfredo.work/assets/projects/harsus-estudio-de-tatuaje/cover.jpg", "url": "https://silfredo.work/projects/harsus-estudio-de-tatuaje.html", "dateCreated": "2026-12-15", "inLanguage": "en", "creator": {"@type": "Person", "name": "Silfredo Núñez", "url": "https://silfredo.work"}}</script>
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300..900&display=swap" rel="stylesheet">
@@ -254,92 +260,70 @@ button,input,select,textarea{font:inherit;color:inherit}
 .send[disabled]{opacity:.6;cursor:wait}
 @media (prefers-reduced-motion:reduce){.fm,.fm-card{transition-duration:.01s}}
 
+/* ---------- PROJECT PAGE ---------- */
+.pr-head{display:flex;justify-content:space-between;align-items:flex-start;gap:32px;padding-top:clamp(32px,5vw,64px);padding-bottom:clamp(24px,3vw,40px)}
+.pr-head .kind{display:block;width:auto;margin-top:14px;padding-left:0;text-align:left;color:var(--red)}
+.dscroll{display:flex;align-items:center;gap:16px;font-size:14px;font-weight:600;padding-top:14px}
+.dscroll i{display:block;width:2px;height:56px;background:var(--red);transform-origin:top;animation:dcue 2.2s cubic-bezier(.6,0,.2,1) infinite}
+@keyframes dcue{0%{transform:scaleY(0)}60%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+.pr-rows{display:grid;gap:clamp(6px,.7vw,10px);padding-inline:var(--gut)}
+.pr-row{display:flex;gap:clamp(6px,.7vw,10px)}
+.pr-row figure{flex:var(--ar) 1 0;aspect-ratio:var(--ar);min-width:0;overflow:hidden;background:#e4e5e5;margin:0}
+.pr-row img,.pr-row video{display:block;width:100%;height:100%;object-fit:cover}
+.pr-text{padding:clamp(28px,4vw,56px) 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,48px)}
+.pr-text p{font-size:clamp(14px,1.1vw,16px);line-height:1.6;color:#2c2f30}
+@media (max-width:700px){
+  .dscroll{display:none}
+  .pr-head{flex-direction:column;gap:6px}
+  /* phone: one image under the other, edge to edge, same gap */
+  .pr-rows{padding-inline:0}
+  .pr-row{flex-direction:column}
+  .pr-row figure{flex:none;width:100%}
+  .pr-text{grid-template-columns:1fr;padding-inline:var(--gut)}
+}
+@media (prefers-reduced-motion:reduce){.dscroll i{animation:none}}
+
   </style>
 </head>
 <body>
 
 <!-- ============ NAV ============ -->
 <header class="nav" id="top">
-  <a class="mark" href="index.html" aria-label="Silfredo Núñez — home"><img src="assets/img/logo.svg" alt="Silfredo Núñez" width="52" height="24" style="width:52px;height:24px"></a>
+  <a class="mark" href="../index.html" aria-label="Silfredo Núñez — home"><img src="../assets/img/logo.svg" alt="Silfredo Núñez" width="52" height="24" style="width:52px;height:24px"></a>
   <nav class="nav-links" id="nav-links" aria-label="Main">
-    <a href="index.html#about">About</a>
-    <a href="projects.html">Projects</a>
-    <a href="decks.html" aria-current="page">Decks</a>
-    <a href="index.html#contact">Contact</a>
+    <a href="../index.html#about">About</a>
+    <a href="../projects/" aria-current="page">Projects</a>
+    <a href="../decks/">Decks</a>
+    <a href="../index.html#contact">Contact</a>
   </nav>
   <div class="nav-right">
     <span class="clock cap" data-clock>Bogotá — 18:20:00</span>
-    <a class="link-arrow" href="index.html#contact">Say Hi, Bestie! <span aria-hidden="true">↗</span></a>
+    <a class="link-arrow" href="../index.html#contact">Say Hi, Bestie! <span aria-hidden="true">↗</span></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav-links">Menu <i></i></button>
   </div>
 </header>
 
-<!-- ============ DECKS ============ -->
-<main class="work work--decks work--page" id="decks">
-  <div class="section-head wrap">
-    <h1 class="display">Decks</h1>
-    <div class="section-side">
-      <p class="muted">Yes, I still do decks. And they still eat.</p>
-      <p class="muted">A peek inside: objectives, concepts, talent, formats and activations, slide by slide.</p>
-    </div>
-  </div>
-  <div class="grid grid--3 wrap">
-    <article class="card reveal" data-deck="tnt-sports-chile-credentials"><a class="stretch" href="deck-tnt-sports-chile-credentials.html" aria-label="Open the TNT Sports Chile Credentials deck"></a>
-      <div class="ph"><img src="assets/decks/tnt-sports-chile-credentials/cover.jpg" alt="TNT Sports Chile Credentials deck cover" loading="lazy"></div>
-      <div class="meta"><span class="num">D01</span><h3>TNT Sports Chile Credentials</h3></div>
-    </article>
-    <article class="card reveal" data-deck="oscars-2025-tnt"><a class="stretch" href="deck-oscars-2025-tnt.html" aria-label="Open the Oscars 2025 × TNT deck"></a>
-      <div class="ph"><img src="assets/decks/oscars-2025-tnt/cover.jpg" alt="Oscars 2025 × TNT deck cover" loading="lazy"></div>
-      <div class="meta"><span class="num">D02</span><h3>Oscars 2025 × TNT</h3></div>
-    </article>
-    <article class="card reveal" data-deck="masterchef-2024-warner-bros-discovery"><a class="stretch" href="deck-masterchef-2024-warner-bros-discovery.html" aria-label="Open the MasterChef 2024 × Warner Bros. Discovery deck"></a>
-      <div class="ph"><img src="assets/decks/masterchef-2024-warner-bros-discovery/cover.jpg" alt="MasterChef 2024 × Warner Bros. Discovery deck cover" loading="lazy"></div>
-      <div class="meta"><span class="num">D03</span><h3>MasterChef 2024 × Warner Bros. Discovery</h3></div>
-    </article>
-    <article class="card reveal" data-deck="buchanans-cosechando-sabores"><a class="stretch" href="deck-buchanans-cosechando-sabores.html" aria-label="Open the Buchanan’s × Cosechando Sabores deck"></a>
-      <div class="ph"><img src="assets/decks/buchanans-cosechando-sabores/cover.jpg" alt="Buchanan’s × Cosechando Sabores deck cover" loading="lazy"></div>
-      <div class="meta"><span class="num">D04</span><h3>Buchanan’s × Cosechando Sabores</h3></div>
-    </article>
-    <article class="card reveal" data-deck="aventura-gastronomica"><a class="stretch" href="deck-aventura-gastronomica.html" aria-label="Open the Aventura Gastronómica deck"></a>
-      <div class="ph"><img src="assets/decks/aventura-gastronomica/cover.jpg" alt="Aventura Gastronómica deck cover" loading="lazy"></div>
-      <div class="meta"><span class="num">D05</span><h3>Aventura Gastronómica</h3></div>
-    </article>
-    <article class="card reveal" data-deck="bon-bon-bum-superman-legacy"><a class="stretch" href="deck-bon-bon-bum-superman-legacy.html" aria-label="Open the Bon Bon Bum × Superman Legacy deck"></a>
-      <div class="ph"><img src="assets/decks/bon-bon-bum-superman-legacy/cover.jpg" alt="Bon Bon Bum × Superman Legacy deck cover" loading="lazy"></div>
-      <div class="meta"><span class="num">D06</span><h3>Bon Bon Bum × Superman Legacy</h3></div>
-    </article>
-    <article class="card reveal" data-deck="game-of-thrones-challenge"><a class="stretch" href="deck-game-of-thrones-challenge.html" aria-label="Open the Game of Thrones Challenge deck"></a>
-      <div class="ph"><img src="assets/decks/game-of-thrones-challenge/cover.jpg" alt="Game of Thrones Challenge deck cover" loading="lazy"></div>
-      <div class="meta"><span class="num">D07</span><h3>Game of Thrones Challenge</h3></div>
-    </article>
-    <article class="card reveal" data-deck="chanel-disney"><a class="stretch" href="deck-chanel-disney.html" aria-label="Open the Chanel × Disney deck"></a>
-      <div class="ph"><img src="assets/decks/chanel-disney/cover.jpg" alt="Chanel × Disney deck cover" loading="lazy"></div>
-      <div class="meta"><span class="num">D08</span><h3>Chanel × Disney</h3></div>
-    </article>
-    <article class="card reveal" data-deck="jeep-national-geographic"><a class="stretch" href="deck-jeep-national-geographic.html" aria-label="Open the Jeep × National Geographic deck"></a>
-      <div class="ph"><img src="assets/decks/jeep-national-geographic/cover.jpg" alt="Jeep × National Geographic deck cover" loading="lazy"></div>
-      <div class="meta"><span class="num">D09</span><h3>Jeep × National Geographic</h3></div>
-    </article>
-    <article class="card reveal" data-deck="carolina-herrera-rabanne"><a class="stretch" href="deck-carolina-herrera-rabanne.html" aria-label="Open the Carolina Herrera × Rabanne deck"></a>
-      <div class="ph"><img src="assets/decks/carolina-herrera-rabanne/cover.jpg" alt="Carolina Herrera × Rabanne deck cover" loading="lazy"></div>
-      <div class="meta"><span class="num">D10</span><h3>Carolina Herrera × Rabanne</h3></div>
-    </article>
-    <article class="card reveal" data-deck="tostao-warner-bros-discovery"><a class="stretch" href="deck-tostao-warner-bros-discovery.html" aria-label="Open the Tostao × Warner Bros. Discovery deck"></a>
-      <div class="ph"><img src="assets/decks/tostao-warner-bros-discovery/cover.jpg" alt="Tostao × Warner Bros. Discovery deck cover" loading="lazy"></div>
-      <div class="meta"><span class="num">D11</span><h3>Tostao × Warner Bros. Discovery</h3></div>
-    </article>
-    <article class="card reveal" data-deck="tren-maya-warner-bros-discovery"><a class="stretch" href="deck-tren-maya-warner-bros-discovery.html" aria-label="Open the Tren Maya × Warner Bros. Discovery deck"></a>
-      <div class="ph"><img src="assets/decks/tren-maya-warner-bros-discovery/cover.jpg" alt="Tren Maya × Warner Bros. Discovery deck cover" loading="lazy"></div>
-      <div class="meta"><span class="num">D12</span><h3>Tren Maya × Warner Bros. Discovery</h3></div>
-    </article>
-    <article class="card reveal" data-deck="rockanfella-credentials"><a class="stretch" href="deck-rockanfella-credentials.html" aria-label="Open the Rockanfella Credentials deck"></a>
-      <div class="ph"><img src="assets/decks/rockanfella-credentials/cover.jpg" alt="Rockanfella Credentials deck cover" loading="lazy"></div>
-      <div class="meta"><span class="num">D13</span><h3>Rockanfella Credentials</h3></div>
-    </article>
-    <article class="card reveal" data-deck="la-furia-somos"><a class="stretch" href="deck-la-furia-somos.html" aria-label="Open the La Furia Somos deck"></a>
-      <div class="ph"><img src="assets/decks/la-furia-somos/cover.jpg" alt="La Furia Somos deck cover" loading="lazy"></div>
-      <div class="meta"><span class="num">D14</span><h3>La Furia Somos</h3></div>
-    </article>
+<!-- ============ PROJECT ============ -->
+<main class="pr">
+  <header class="pr-head wrap">
+    <div><h1 class="hero-title">Harsus _ Estudio de Tatuaje</h1><span class="cap kind">Branding</span></div>
+    <div class="dscroll" aria-hidden="true"><span>Scroll</span><i></i></div>
+  </header>
+  <div class="pr-rows">
+    <div class="pr-row"><figure style="--ar:1.7778"><img src="../assets/projects/harsus-estudio-de-tatuaje/01.jpg" width="2400" height="1350" alt="Harsus _ Estudio de Tatuaje — Branding, image 1"></figure></div>
+    <div class="pr-text"><p>Harsus is a tattoo studio whose identity draws on the ritual weight of Okina, the elder masks of Japanese Noh theatre associated with ceremony and blessing. We translated that heritage into a bold, contemporary brand: a mask emblem that works as the studio’s seal, a heavy wordmark that carries the ® like a signature, and the katakana 入れ墨 (irezumi, the Japanese art of tattooing) as a quiet cultural anchor.</p><p>The palette moves between Crayola Red, Falu Red, Raisin Black and Ghost White, keeping every touchpoint high-contrast and unmistakably Harsus. From social media and posters to business cards, stationery and studio objects, the system is built to feel like a ritual: intentional, intense and made to be remembered.</p></div>
+    <div class="pr-row"><figure style="--ar:2.3144"><img src="../assets/projects/harsus-estudio-de-tatuaje/02.jpg" width="2400" height="1037" alt="Harsus _ Estudio de Tatuaje — Branding, image 2" loading="lazy"></figure></div>
+    <div class="pr-row"><figure style="--ar:1.7778"><img src="../assets/projects/harsus-estudio-de-tatuaje/03.jpg" width="2400" height="1350" alt="Harsus _ Estudio de Tatuaje — Branding, image 3" loading="lazy"></figure></div>
+    <div class="pr-row"><figure style="--ar:0.7500"><img src="../assets/projects/harsus-estudio-de-tatuaje/04.jpg" width="1080" height="1440" alt="Harsus _ Estudio de Tatuaje — Branding, image 4" loading="lazy"></figure><figure style="--ar:1.7778"><img src="../assets/projects/harsus-estudio-de-tatuaje/05.jpg" width="2400" height="1350" alt="Harsus _ Estudio de Tatuaje — Branding, image 5" loading="lazy"></figure></div>
+    <div class="pr-row"><figure style="--ar:1.7778"><img src="../assets/projects/harsus-estudio-de-tatuaje/06.jpg" width="2400" height="1350" alt="Harsus _ Estudio de Tatuaje — Branding, image 6" loading="lazy"></figure></div>
+    <div class="pr-row"><figure style="--ar:1.7778"><img src="../assets/projects/harsus-estudio-de-tatuaje/07.jpg" width="2400" height="1350" alt="Harsus _ Estudio de Tatuaje — Branding, image 7" loading="lazy"></figure></div>
+    <div class="pr-row"><figure style="--ar:0.7500"><img src="../assets/projects/harsus-estudio-de-tatuaje/08.jpg" width="1080" height="1440" alt="Harsus _ Estudio de Tatuaje — Branding, image 8" loading="lazy"></figure><figure style="--ar:1.7778"><img src="../assets/projects/harsus-estudio-de-tatuaje/09.jpg" width="2400" height="1350" alt="Harsus _ Estudio de Tatuaje — Branding, image 9" loading="lazy"></figure></div>
+    <div class="pr-row"><figure style="--ar:1.7778"><img src="../assets/projects/harsus-estudio-de-tatuaje/10.jpg" width="2400" height="1350" alt="Harsus _ Estudio de Tatuaje — Branding, image 10" loading="lazy"></figure></div>
+    <div class="pr-row"><figure style="--ar:0.7500"><img src="../assets/projects/harsus-estudio-de-tatuaje/11.jpg" width="1080" height="1440" alt="Harsus _ Estudio de Tatuaje — Branding, image 11" loading="lazy"></figure><figure style="--ar:0.7500"><img src="../assets/projects/harsus-estudio-de-tatuaje/12.jpg" width="1080" height="1440" alt="Harsus _ Estudio de Tatuaje — Branding, image 12" loading="lazy"></figure><figure style="--ar:0.7500"><img src="../assets/projects/harsus-estudio-de-tatuaje/13.jpg" width="1080" height="1440" alt="Harsus _ Estudio de Tatuaje — Branding, image 13" loading="lazy"></figure></div>
+    <div class="pr-row"><figure style="--ar:1.7778"><img src="../assets/projects/harsus-estudio-de-tatuaje/14.jpg" width="2400" height="1350" alt="Harsus _ Estudio de Tatuaje — Branding, image 14" loading="lazy"></figure></div>
+    <div class="pr-row"><figure style="--ar:2.3148"><img src="../assets/projects/harsus-estudio-de-tatuaje/15.gif" width="2500" height="1080" alt="Harsus _ Estudio de Tatuaje — Branding, image 15" loading="lazy"></figure></div>
+    <div class="pr-row"><figure style="--ar:1.7778"><img src="../assets/projects/harsus-estudio-de-tatuaje/16.jpg" width="2400" height="1350" alt="Harsus _ Estudio de Tatuaje — Branding, image 16" loading="lazy"></figure><figure style="--ar:0.7500"><img src="../assets/projects/harsus-estudio-de-tatuaje/17.jpg" width="1080" height="1440" alt="Harsus _ Estudio de Tatuaje — Branding, image 17" loading="lazy"></figure></div>
+    <div class="pr-row"><figure style="--ar:1.7778"><img src="../assets/projects/harsus-estudio-de-tatuaje/18.jpg" width="2400" height="1350" alt="Harsus _ Estudio de Tatuaje — Branding, image 18" loading="lazy"></figure></div>
   </div>
 </main>
 
@@ -347,7 +331,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 <section class="cta">
   <div class="wrap">
     <h2 class="contact-title">Got a brand that deserves its moment? <strong class="red">Let's talk.</strong></h2>
-    <a class="btn" href="index.html#contact">Say Hi, Bestie! ↗</a>
+    <a class="btn" href="../index.html#contact">Say Hi, Bestie! ↗</a>
   </div>
 </section>
 
@@ -356,7 +340,7 @@ button,input,select,textarea{font:inherit;color:inherit}
   <div class="wrap">
     <div class="foot-top">
       <a class="foot-mail" href="mailto:hello@silfredo.work"><em>hello</em>@silfredo.work</a>
-      <div class="foot-col"><span class="cap">Menu</span><a href="index.html#about">About</a><a href="projects.html">Projects</a><a href="decks.html">Decks</a><a href="index.html#contact">Contact</a></div>
+      <div class="foot-col"><span class="cap">Menu</span><a href="../index.html#about">About</a><a href="../projects/">Projects</a><a href="../decks/">Decks</a><a href="../index.html#contact">Contact</a></div>
       <div class="foot-col"><span class="cap">Social</span><a href="https://instagram.com/silfre.do" target="_blank" rel="noopener">Instagram</a><a href="https://dribbble.com/silfredo" target="_blank" rel="noopener">Dribbble</a></div>
       <div class="foot-col"><span class="cap">Based in</span><span>Bogotá, Colombia</span><span>GMT −5</span></div>
     </div>
@@ -365,9 +349,9 @@ button,input,select,textarea{font:inherit;color:inherit}
   </div>
 </footer>
 
-<script src="assets/projects-data.js?v=7"></script>
-<script src="assets/decks-data.js?v=5"></script>
-<script src="assets/js/lenis.min.js?v=4"></script>
-<script src="assets/js/main.js?v=4" defer></script>
+<script src="../assets/projects-data.js?v=7"></script>
+<script src="../assets/decks-data.js?v=5"></script>
+<script src="../assets/js/lenis.min.js?v=4"></script>
+<script src="../assets/js/main.js?v=4" defer></script>
 </body>
 </html>

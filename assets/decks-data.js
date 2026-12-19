@@ -1,9 +1,29 @@
-/* One entry per deck. Each deck has its own page: deck-<slug>.html (generated).
+/* One entry per deck. Each deck has its own page: decks/<slug>.html (generated).
    Slides: assets/decks/<slug>/01.jpg …  Hover thumbnails: assets/decks/<slug>/p/ */
 window.DECKS = [
  {
-  "slug": "tnt-sports-chile-credentials",
+  "slug": "brand-overview-octavia-morgan",
   "num": "D01",
+  "title": "Brand Overview _ Octavia Morgan",
+  "cover": "assets/decks/brand-overview-octavia-morgan/cover.jpg",
+  "slides": 16,
+  "preview": [
+   "assets/decks/brand-overview-octavia-morgan/p/02.jpg",
+   "assets/decks/brand-overview-octavia-morgan/p/04.jpg",
+   "assets/decks/brand-overview-octavia-morgan/p/05.jpg",
+   "assets/decks/brand-overview-octavia-morgan/p/07.jpg",
+   "assets/decks/brand-overview-octavia-morgan/p/08.jpg",
+   "assets/decks/brand-overview-octavia-morgan/p/10.jpg",
+   "assets/decks/brand-overview-octavia-morgan/p/11.jpg",
+   "assets/decks/brand-overview-octavia-morgan/p/13.jpg",
+   "assets/decks/brand-overview-octavia-morgan/p/14.jpg",
+   "assets/decks/brand-overview-octavia-morgan/p/16.jpg"
+  ],
+  "desc": "A brand overview of Octavia Morgan Los Angeles, an independent, founder-led fragrance and body care house: its story, press and awards, sensory experience, collection and ingredients philosophy."
+ },
+ {
+  "slug": "tnt-sports-chile-credentials",
+  "num": "D02",
   "title": "TNT Sports Chile Credentials",
   "cover": "assets/decks/tnt-sports-chile-credentials/cover.jpg",
   "slides": 39,
@@ -23,7 +43,7 @@ window.DECKS = [
  },
  {
   "slug": "oscars-2025-tnt",
-  "num": "D02",
+  "num": "D03",
   "title": "Oscars 2025 × TNT",
   "cover": "assets/decks/oscars-2025-tnt/cover.jpg",
   "slides": 24,
@@ -43,7 +63,7 @@ window.DECKS = [
  },
  {
   "slug": "masterchef-2024-warner-bros-discovery",
-  "num": "D03",
+  "num": "D04",
   "title": "MasterChef 2024 × Warner Bros. Discovery",
   "cover": "assets/decks/masterchef-2024-warner-bros-discovery/cover.jpg",
   "slides": 26,
@@ -63,7 +83,7 @@ window.DECKS = [
  },
  {
   "slug": "buchanans-cosechando-sabores",
-  "num": "D04",
+  "num": "D05",
   "title": "Buchanan’s × Cosechando Sabores",
   "cover": "assets/decks/buchanans-cosechando-sabores/cover.jpg",
   "slides": 38,
@@ -83,7 +103,7 @@ window.DECKS = [
  },
  {
   "slug": "aventura-gastronomica",
-  "num": "D05",
+  "num": "D06",
   "title": "Aventura Gastronómica",
   "cover": "assets/decks/aventura-gastronomica/cover.jpg",
   "slides": 11,
@@ -103,7 +123,7 @@ window.DECKS = [
  },
  {
   "slug": "bon-bon-bum-superman-legacy",
-  "num": "D06",
+  "num": "D07",
   "title": "Bon Bon Bum × Superman Legacy",
   "cover": "assets/decks/bon-bon-bum-superman-legacy/cover.jpg",
   "slides": 12,
@@ -123,7 +143,7 @@ window.DECKS = [
  },
  {
   "slug": "game-of-thrones-challenge",
-  "num": "D07",
+  "num": "D08",
   "title": "Game of Thrones Challenge",
   "cover": "assets/decks/game-of-thrones-challenge/cover.jpg",
   "slides": 17,
@@ -143,7 +163,7 @@ window.DECKS = [
  },
  {
   "slug": "chanel-disney",
-  "num": "D08",
+  "num": "D09",
   "title": "Chanel × Disney",
   "cover": "assets/decks/chanel-disney/cover.jpg",
   "slides": 33,
@@ -163,7 +183,7 @@ window.DECKS = [
  },
  {
   "slug": "jeep-national-geographic",
-  "num": "D09",
+  "num": "D10",
   "title": "Jeep × National Geographic",
   "cover": "assets/decks/jeep-national-geographic/cover.jpg",
   "slides": 17,
@@ -183,7 +203,7 @@ window.DECKS = [
  },
  {
   "slug": "carolina-herrera-rabanne",
-  "num": "D10",
+  "num": "D11",
   "title": "Carolina Herrera × Rabanne",
   "cover": "assets/decks/carolina-herrera-rabanne/cover.jpg",
   "slides": 23,
@@ -203,7 +223,7 @@ window.DECKS = [
  },
  {
   "slug": "tostao-warner-bros-discovery",
-  "num": "D11",
+  "num": "D12",
   "title": "Tostao × Warner Bros. Discovery",
   "cover": "assets/decks/tostao-warner-bros-discovery/cover.jpg",
   "slides": 30,
@@ -223,7 +243,7 @@ window.DECKS = [
  },
  {
   "slug": "tren-maya-warner-bros-discovery",
-  "num": "D12",
+  "num": "D13",
   "title": "Tren Maya × Warner Bros. Discovery",
   "cover": "assets/decks/tren-maya-warner-bros-discovery/cover.jpg",
   "slides": 27,
@@ -243,7 +263,7 @@ window.DECKS = [
  },
  {
   "slug": "rockanfella-credentials",
-  "num": "D13",
+  "num": "D14",
   "title": "Rockanfella Credentials",
   "cover": "assets/decks/rockanfella-credentials/cover.jpg",
   "slides": 13,
@@ -263,7 +283,7 @@ window.DECKS = [
  },
  {
   "slug": "la-furia-somos",
-  "num": "D14",
+  "num": "D15",
   "title": "La Furia Somos",
   "cover": "assets/decks/la-furia-somos/cover.jpg",
   "slides": 13,

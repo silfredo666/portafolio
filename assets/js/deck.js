@@ -2,18 +2,19 @@
 (() => {
   const D = window.DECKS || [], slug = document.body.dataset.deck || new URLSearchParams(location.search).get('d');
   const deck = D.find(d => d.slug === slug && d.slides > 0);
-  if (!deck) { location.replace('decks.html'); return; }
+  if (!deck) { location.replace((document.documentElement.dataset.root || '') + 'decks/'); return; }
+  const ROOT = document.documentElement.dataset.root || '';
   const $ = s => document.querySelector(s), pad = n => String(n).padStart(2, '0');
   const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
-  const N = deck.slides, srcs = Array.from({ length: N }, (_, i) => `assets/decks/${deck.slug}/${pad(i + 1)}.jpg`);
+  const N = deck.slides, srcs = Array.from({ length: N }, (_, i) => `${ROOT}assets/decks/${deck.slug}/${pad(i + 1)}.jpg`);
   const lenis = window.__lenis || null;
 
     const pcard = $('#pcard'), pimg = $('#p0');
 
   /* three more decks */
   $('#moregrid').innerHTML = [...D.slice(D.indexOf(deck) + 1), ...D.slice(0, D.indexOf(deck))].slice(0, 3).map(d =>
-    `<article class="card"${d.slides ? ` data-deck="${d.slug}"` : ''}><a class="stretch" href="deck-${d.slug}.html" aria-label="${d.title}"></a>
-     <div class="ph"><img src="${d.cover}" alt="${d.title} deck" loading="lazy"></div>
+    `<article class="card"${d.slides ? ` data-deck="${d.slug}"` : ''}><a class="stretch" href="${d.slug}.html" aria-label="${d.title}"></a>
+     <div class="ph"><img src="${ROOT}${d.cover}" alt="${d.title} deck" loading="lazy"></div>
      <div class="meta"><span class="num">${d.num}</span><h3>${d.title}${d.tag ? ` <span>— ${d.tag}</span>` : ''}</h3></div></article>`).join('');
   window.initDeckPreviews && window.initDeckPreviews();
 

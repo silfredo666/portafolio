@@ -1,23 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-root="../">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Rockanfella Credentials · Deck by Silfredo Núñez</title>
-  <meta name="description" content="Credentials deck for Rockanfella production studio: TV, advertising and digital content with crews in the USA and México.">
-  <meta property="og:title" content="Rockanfella Credentials · Deck by Silfredo Núñez">
-  <meta property="og:description" content="Credentials deck for Rockanfella production studio: TV, advertising and digital content with crews in the USA and México.">
-  <meta property="og:image" content="https://silfredo.work/assets/decks/rockanfella-credentials/cover.jpg">
+  <title>Decks — Silfredo Núñez</title>
+  <meta name="description" content="Yes, I still do decks. And they still eat. A peek inside: objectives, concepts, talent, formats and activations, slide by slide.">
+  <meta property="og:title" content="Decks — Silfredo Núñez">
+  <meta property="og:description" content="Yes, I still do decks. And they still eat. A peek inside: objectives, concepts, talent, formats and activations, slide by slide.">
+  <meta property="og:image" content="assets/img/hero.jpg">
   <meta name="theme-color" content="#fd392c">
-  <meta name="keywords" content="Rockanfella, production studio, estudio de producción, credenciales, TV, publicidad, contenido digital, videoclips, Miami, México, presentación de credenciales">
-  <meta name="author" content="Silfredo Núñez">
-  <link rel="canonical" href="https://silfredo.work/deck-rockanfella-credentials.html">
-  <meta property="og:type" content="article"><meta property="og:url" content="https://silfredo.work/deck-rockanfella-credentials.html">
-  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://silfredo.work/assets/decks/rockanfella-credentials/cover.jpg">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Rockanfella Credentials", "description": "Credentials deck for Rockanfella production studio: TV, advertising and digital content with crews in the USA and México.", "keywords": "Rockanfella, production studio, estudio de producción, credenciales, TV, publicidad, contenido digital, videoclips, Miami, México, presentación de credenciales", "image": "https://silfredo.work/assets/decks/rockanfella-credentials/cover.jpg", "url": "https://silfredo.work/deck-rockanfella-credentials.html", "inLanguage": "en", "creator": {"@type": "Person", "name": "Silfredo Núñez", "url": "https://silfredo.work"}}</script>
-  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
-  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300..900&display=swap" rel="stylesheet">
@@ -260,132 +254,113 @@ button,input,select,textarea{font:inherit;color:inherit}
 .send[disabled]{opacity:.6;cursor:wait}
 @media (prefers-reduced-motion:reduce){.fm,.fm-card{transition-duration:.01s}}
 
-/* ---------- DECK PAGE ---------- */
-.dintro{padding-top:clamp(32px,5vw,64px)}
-.dintro-top{display:flex;justify-content:space-between;align-items:flex-start;gap:40px}
-.dscroll{display:flex;align-items:center;gap:16px;font-size:14px;font-weight:600;padding-top:14px}
-.dscroll i{display:block;width:2px;height:56px;background:var(--red);transform-origin:top;animation:dcue 2.2s cubic-bezier(.6,0,.2,1) infinite}
-@keyframes dcue{0%{transform:scaleY(0)}60%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
-.dlead{margin-top:20px;max-width:58ch;font-size:clamp(15px,1.2vw,18px);line-height:1.45}
-.player{padding:clamp(28px,3.5vw,48px) var(--gut) 0}
-.pcard{position:relative;aspect-ratio:16/9;overflow:hidden;background:#111;cursor:pointer;margin:0}
-.pcard img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
-.pcard:hover img{transform:scale(1.015)}
-.pcard.gone{visibility:hidden}
-.more{padding:clamp(80px,10vw,150px) 0 clamp(80px,10vw,140px)}
-.more .grid{margin-top:32px}
-
-/* ---------- IMMERSIVE VIEWER ---------- */
-.imm{position:fixed;inset:0;z-index:100;visibility:hidden;color:#fff;overscroll-behavior:contain}
-.imm.on{visibility:visible}
-.imm.idle{cursor:none}
-.imm-bg{position:absolute;inset:0;background:rgba(6,6,6,.9);-webkit-backdrop-filter:blur(26px);backdrop-filter:blur(26px);opacity:0;transition:opacity .8s}
-.imm.open .imm-bg{opacity:1}
-.ist{position:absolute;inset:0;overflow:hidden;clip-path:inset(0px);transform-origin:50% 50%;touch-action:none;cursor:grab;transition:transform 1s cubic-bezier(.76,0,.2,1),clip-path 1s cubic-bezier(.76,0,.2,1)}
-.ist.grab{cursor:grabbing}
-.glow{position:absolute;inset:-10%;width:120%;height:120%;object-fit:cover;filter:blur(60px) brightness(.55) saturate(1.2);opacity:0;transition:opacity .8s}
-.zw{position:absolute;inset:0;transition:transform .35s cubic-bezier(.2,.7,.1,1)}
-.zw.live{transition:none}
-.trk{position:absolute;inset:0;transition:transform 1s cubic-bezier(.65,0,.25,1);will-change:transform}
-.trk.drag{transition:none}
-.sl{height:100%;display:grid;place-items:center}
-.sl img{display:block;height:auto;max-width:none;width:min(100vw,177.78vh);width:min(100vw,calc(100dvh * 16 / 9));aspect-ratio:16/9;object-fit:cover;user-select:none;-webkit-user-drag:none}
-.ibar{position:absolute;left:0;right:0;bottom:0;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:20px;height:clamp(64px,10vh,100px);padding:0 clamp(20px,4.4vw,72px) env(safe-area-inset-bottom,0px);background:rgba(255,255,255,.06);-webkit-backdrop-filter:blur(26px) saturate(1.6);backdrop-filter:blur(26px) saturate(1.6);opacity:0;transform:translateY(14px);pointer-events:none;transition:opacity .45s,transform .45s}
-.imm.ui .ibar{opacity:1;transform:none;pointer-events:auto}
-.ibar p{font-size:clamp(12px,1.05vw,15px);font-weight:600;text-align:center}
-.ibar .t{display:none}
-@media (hover:none){.ibar .d{display:none}.ibar .t{display:inline}}
-.lg{display:block;width:46px;height:22px;background:var(--red);-webkit-mask:url(assets/img/logo.svg) center/contain no-repeat;mask:url(assets/img/logo.svg) center/contain no-repeat}
-.lg--w{background:#fff}
-.ix{background:none;border:0;padding:0;cursor:pointer;width:44px;height:44px;display:grid;place-items:center;color:#fff;transition:color .25s,transform .5s cubic-bezier(.3,1.5,.4,1)}
-.ix:hover{color:var(--red);transform:rotate(90deg) scale(1.12)}
-.fin{position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;text-align:center;padding:clamp(20px,3vw,44px) 4vw clamp(36px,7vh,80px);opacity:0;pointer-events:none;transition:opacity .9s;
-  background:radial-gradient(55% 50% at 14% 92%,rgba(253,57,44,.9),transparent 70%),radial-gradient(45% 40% at 88% 8%,rgba(214,48,36,.8),transparent 70%),radial-gradient(40% 40% at 50% 38%,rgba(26,8,6,.85),transparent 70%),rgba(38,14,11,.9);
-  -webkit-backdrop-filter:blur(40px);backdrop-filter:blur(40px)}
-.fin.on{opacity:1;pointer-events:auto}
-.fin h2{font-weight:300;font-size:clamp(40px,9.4vw,160px);line-height:1;letter-spacing:-.035em}
-.fin .mid{margin:auto 0;display:flex;flex-direction:column;align-items:center;gap:clamp(36px,10vh,130px)}
-.f1{font-weight:300;font-size:clamp(24px,3.2vw,52px);letter-spacing:-.02em}
-.f2{font-weight:300;font-size:clamp(14px,1.5vw,22px);max-width:46ch}
-.gb:focus{outline:none}.gb{background:none;border:0;padding:0 0 5px;cursor:pointer;position:relative;font-weight:600;font-size:clamp(14px,1.1vw,17px);padding-bottom:5px;color:#fff}
-.gb::after{content:'';position:absolute;left:0;right:0;bottom:0;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.2,.7,.1,1)}
-.gb:hover::after{transform:scaleX(1)}
-@media (max-width:700px){.dscroll{display:none}.ist{cursor:default}}
-@media (prefers-reduced-motion:reduce){.ist,.trk,.imm-bg,.fin{transition-duration:.01s}.dscroll i{animation:none}}
-.disc{margin-top:18px;max-width:70ch;font-size:12px;line-height:1.5;color:#6b6f70}
-.disc--w{margin-top:18px;max-width:52ch;color:rgba(255,255,255,.7)}
-
   </style>
 </head>
-<body data-deck="rockanfella-credentials">
+<body>
 
 <!-- ============ NAV ============ -->
 <header class="nav" id="top">
-  <a class="mark" href="index.html" aria-label="Silfredo Núñez — home"><img src="assets/img/logo.svg" alt="Silfredo Núñez" width="52" height="24" style="width:52px;height:24px"></a>
+  <a class="mark" href="../index.html" aria-label="Silfredo Núñez — home"><img src="../assets/img/logo.svg" alt="Silfredo Núñez" width="52" height="24" style="width:52px;height:24px"></a>
   <nav class="nav-links" id="nav-links" aria-label="Main">
-    <a href="index.html#about">About</a>
-    <a href="projects.html">Projects</a>
-    <a href="decks.html" aria-current="page">Decks</a>
-    <a href="index.html#contact">Contact</a>
+    <a href="../index.html#about">About</a>
+    <a href="../projects/">Projects</a>
+    <a href="../decks/" aria-current="page">Decks</a>
+    <a href="../index.html#contact">Contact</a>
   </nav>
   <div class="nav-right">
     <span class="clock cap" data-clock>Bogotá — 18:20:00</span>
-    <a class="link-arrow" href="index.html#contact">Say Hi, Bestie! <span aria-hidden="true">↗</span></a>
+    <a class="link-arrow" href="../index.html#contact">Say Hi, Bestie! <span aria-hidden="true">↗</span></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav-links">Menu <i></i></button>
   </div>
 </header>
-<!-- ============ INTRO ============ -->
-<header class="dintro wrap">
-  <div class="dintro-top">
-    <h1 class="hero-title" id="dtitle">Rockanfella Credentials</h1>
-    <div class="dscroll" aria-hidden="true"><span>Scroll</span><i></i></div>
-  </div>
-  <p class="dlead" id="ddesc">Credentials for Rockanfella, a production studio with crews in the USA and México creating TV, advertising and digital content with broadcast quality.</p>
-</header>
 
-<!-- ============ FRAMED PRESENTATION (expands to full screen) ============ -->
-<section class="player" id="player">
-  <figure class="pcard" id="pcard" tabindex="0" role="button" aria-label="Open the presentation full screen">
-    <img id="p0" src="assets/decks/rockanfella-credentials/cover.jpg" alt="Rockanfella Credentials deck, cover slide">
-  </figure>
-  <p class="disc">This project is displayed for portfolio purposes only. All intellectual property rights belong to their respective owners.</p>
-</section>
-
-<!-- ============ MORE DECKS ============ -->
-<section class="more" id="more">
-  <div class="wrap">
-    <h2 class="h3">More decks</h2>
-    <div class="grid grid--3" id="moregrid"></div>
-  </div>
-</section>
-
-<!-- ============ IMMERSIVE VIEWER ============ -->
-<div class="imm" id="imm" role="dialog" aria-modal="true" aria-label="Presentation">
-  <div class="imm-bg"></div>
-  <div class="ist" id="ist"><img class="glow" id="glow" alt=""><div class="zw" id="zw"><div class="trk" id="trk"></div></div></div>
-  <div class="ibar" id="ibar">
-    <span class="lg" aria-hidden="true"></span>
-    <p><span class="d">Scroll or drag to move · Double-click to zoom.</span><span class="t">Swipe to move · Double-tap to zoom.</span></p>
-    <button class="ix" id="ix" aria-label="Exit presentation"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M3 3L21 21M21 3L3 21" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
-  </div>
-  <div class="fin" id="fin">
-    <h2>That’s the whole deck.</h2>
-    <div class="mid">
-      <p class="f1">Thanks for making it to the final</p>
-      <p class="f2">Just a friendly reminder: This is exactly how your brand should look when you work with me.</p>
-      <span class="lg lg--w" aria-hidden="true"></span>
+<!-- ============ DECKS ============ -->
+<main class="work work--decks work--page" id="decks">
+  <div class="section-head wrap">
+    <h1 class="display">Decks</h1>
+    <div class="section-side">
+      <p class="muted">Yes, I still do decks. And they still eat.</p>
+      <p class="muted">A peek inside: objectives, concepts, talent, formats and activations, slide by slide.</p>
     </div>
-    <button class="gb" id="gb">Go Back</button>
-    <p class="disc disc--w">This project is displayed for portfolio purposes only. All intellectual property rights belong to their respective owners.</p>
   </div>
-</div>
+  <div class="grid grid--3 wrap">
+    <article class="card reveal" data-deck="brand-overview-octavia-morgan"><a class="stretch" href="../decks/brand-overview-octavia-morgan.html" aria-label="Open the Brand Overview _ Octavia Morgan deck"></a>
+      <div class="ph"><img src="../assets/decks/brand-overview-octavia-morgan/cover.jpg" alt="Brand Overview _ Octavia Morgan deck cover" loading="lazy"></div>
+      <div class="meta"><span class="num">D01</span><h3>Brand Overview _ Octavia Morgan</h3></div>
+    </article>
+    <article class="card reveal" data-deck="tnt-sports-chile-credentials"><a class="stretch" href="../decks/tnt-sports-chile-credentials.html" aria-label="Open the TNT Sports Chile Credentials deck"></a>
+      <div class="ph"><img src="../assets/decks/tnt-sports-chile-credentials/cover.jpg" alt="TNT Sports Chile Credentials deck cover" loading="lazy"></div>
+      <div class="meta"><span class="num">D02</span><h3>TNT Sports Chile Credentials</h3></div>
+    </article>
+    <article class="card reveal" data-deck="oscars-2025-tnt"><a class="stretch" href="../decks/oscars-2025-tnt.html" aria-label="Open the Oscars 2025 × TNT deck"></a>
+      <div class="ph"><img src="../assets/decks/oscars-2025-tnt/cover.jpg" alt="Oscars 2025 × TNT deck cover" loading="lazy"></div>
+      <div class="meta"><span class="num">D03</span><h3>Oscars 2025 × TNT</h3></div>
+    </article>
+    <article class="card reveal" data-deck="masterchef-2024-warner-bros-discovery"><a class="stretch" href="../decks/masterchef-2024-warner-bros-discovery.html" aria-label="Open the MasterChef 2024 × Warner Bros. Discovery deck"></a>
+      <div class="ph"><img src="../assets/decks/masterchef-2024-warner-bros-discovery/cover.jpg" alt="MasterChef 2024 × Warner Bros. Discovery deck cover" loading="lazy"></div>
+      <div class="meta"><span class="num">D04</span><h3>MasterChef 2024 × Warner Bros. Discovery</h3></div>
+    </article>
+    <article class="card reveal" data-deck="buchanans-cosechando-sabores"><a class="stretch" href="../decks/buchanans-cosechando-sabores.html" aria-label="Open the Buchanan’s × Cosechando Sabores deck"></a>
+      <div class="ph"><img src="../assets/decks/buchanans-cosechando-sabores/cover.jpg" alt="Buchanan’s × Cosechando Sabores deck cover" loading="lazy"></div>
+      <div class="meta"><span class="num">D05</span><h3>Buchanan’s × Cosechando Sabores</h3></div>
+    </article>
+    <article class="card reveal" data-deck="aventura-gastronomica"><a class="stretch" href="../decks/aventura-gastronomica.html" aria-label="Open the Aventura Gastronómica deck"></a>
+      <div class="ph"><img src="../assets/decks/aventura-gastronomica/cover.jpg" alt="Aventura Gastronómica deck cover" loading="lazy"></div>
+      <div class="meta"><span class="num">D06</span><h3>Aventura Gastronómica</h3></div>
+    </article>
+    <article class="card reveal" data-deck="bon-bon-bum-superman-legacy"><a class="stretch" href="../decks/bon-bon-bum-superman-legacy.html" aria-label="Open the Bon Bon Bum × Superman Legacy deck"></a>
+      <div class="ph"><img src="../assets/decks/bon-bon-bum-superman-legacy/cover.jpg" alt="Bon Bon Bum × Superman Legacy deck cover" loading="lazy"></div>
+      <div class="meta"><span class="num">D07</span><h3>Bon Bon Bum × Superman Legacy</h3></div>
+    </article>
+    <article class="card reveal" data-deck="game-of-thrones-challenge"><a class="stretch" href="../decks/game-of-thrones-challenge.html" aria-label="Open the Game of Thrones Challenge deck"></a>
+      <div class="ph"><img src="../assets/decks/game-of-thrones-challenge/cover.jpg" alt="Game of Thrones Challenge deck cover" loading="lazy"></div>
+      <div class="meta"><span class="num">D08</span><h3>Game of Thrones Challenge</h3></div>
+    </article>
+    <article class="card reveal" data-deck="chanel-disney"><a class="stretch" href="../decks/chanel-disney.html" aria-label="Open the Chanel × Disney deck"></a>
+      <div class="ph"><img src="../assets/decks/chanel-disney/cover.jpg" alt="Chanel × Disney deck cover" loading="lazy"></div>
+      <div class="meta"><span class="num">D09</span><h3>Chanel × Disney</h3></div>
+    </article>
+    <article class="card reveal" data-deck="jeep-national-geographic"><a class="stretch" href="../decks/jeep-national-geographic.html" aria-label="Open the Jeep × National Geographic deck"></a>
+      <div class="ph"><img src="../assets/decks/jeep-national-geographic/cover.jpg" alt="Jeep × National Geographic deck cover" loading="lazy"></div>
+      <div class="meta"><span class="num">D10</span><h3>Jeep × National Geographic</h3></div>
+    </article>
+    <article class="card reveal" data-deck="carolina-herrera-rabanne"><a class="stretch" href="../decks/carolina-herrera-rabanne.html" aria-label="Open the Carolina Herrera × Rabanne deck"></a>
+      <div class="ph"><img src="../assets/decks/carolina-herrera-rabanne/cover.jpg" alt="Carolina Herrera × Rabanne deck cover" loading="lazy"></div>
+      <div class="meta"><span class="num">D11</span><h3>Carolina Herrera × Rabanne</h3></div>
+    </article>
+    <article class="card reveal" data-deck="tostao-warner-bros-discovery"><a class="stretch" href="../decks/tostao-warner-bros-discovery.html" aria-label="Open the Tostao × Warner Bros. Discovery deck"></a>
+      <div class="ph"><img src="../assets/decks/tostao-warner-bros-discovery/cover.jpg" alt="Tostao × Warner Bros. Discovery deck cover" loading="lazy"></div>
+      <div class="meta"><span class="num">D12</span><h3>Tostao × Warner Bros. Discovery</h3></div>
+    </article>
+    <article class="card reveal" data-deck="tren-maya-warner-bros-discovery"><a class="stretch" href="../decks/tren-maya-warner-bros-discovery.html" aria-label="Open the Tren Maya × Warner Bros. Discovery deck"></a>
+      <div class="ph"><img src="../assets/decks/tren-maya-warner-bros-discovery/cover.jpg" alt="Tren Maya × Warner Bros. Discovery deck cover" loading="lazy"></div>
+      <div class="meta"><span class="num">D13</span><h3>Tren Maya × Warner Bros. Discovery</h3></div>
+    </article>
+    <article class="card reveal" data-deck="rockanfella-credentials"><a class="stretch" href="../decks/rockanfella-credentials.html" aria-label="Open the Rockanfella Credentials deck"></a>
+      <div class="ph"><img src="../assets/decks/rockanfella-credentials/cover.jpg" alt="Rockanfella Credentials deck cover" loading="lazy"></div>
+      <div class="meta"><span class="num">D14</span><h3>Rockanfella Credentials</h3></div>
+    </article>
+    <article class="card reveal" data-deck="la-furia-somos"><a class="stretch" href="../decks/la-furia-somos.html" aria-label="Open the La Furia Somos deck"></a>
+      <div class="ph"><img src="../assets/decks/la-furia-somos/cover.jpg" alt="La Furia Somos deck cover" loading="lazy"></div>
+      <div class="meta"><span class="num">D15</span><h3>La Furia Somos</h3></div>
+    </article>
+  </div>
+</main>
+
+<!-- ============ CTA ============ -->
+<section class="cta">
+  <div class="wrap">
+    <h2 class="contact-title">Got a brand that deserves its moment? <strong class="red">Let's talk.</strong></h2>
+    <a class="btn" href="../index.html#contact">Say Hi, Bestie! ↗</a>
+  </div>
+</section>
 
 <!-- ============ FOOTER ============ -->
 <footer class="foot">
   <div class="wrap">
     <div class="foot-top">
       <a class="foot-mail" href="mailto:hello@silfredo.work"><em>hello</em>@silfredo.work</a>
-      <div class="foot-col"><span class="cap">Menu</span><a href="index.html#about">About</a><a href="projects.html">Projects</a><a href="decks.html">Decks</a><a href="index.html#contact">Contact</a></div>
+      <div class="foot-col"><span class="cap">Menu</span><a href="../index.html#about">About</a><a href="../projects/">Projects</a><a href="../decks/">Decks</a><a href="../index.html#contact">Contact</a></div>
       <div class="foot-col"><span class="cap">Social</span><a href="https://instagram.com/silfre.do" target="_blank" rel="noopener">Instagram</a><a href="https://dribbble.com/silfredo" target="_blank" rel="noopener">Dribbble</a></div>
       <div class="foot-col"><span class="cap">Based in</span><span>Bogotá, Colombia</span><span>GMT −5</span></div>
     </div>
@@ -394,10 +369,9 @@ button,input,select,textarea{font:inherit;color:inherit}
   </div>
 </footer>
 
-<script src="assets/projects-data.js?v=7"></script>
-<script src="assets/decks-data.js?v=5"></script>
-<script src="assets/js/lenis.min.js?v=4"></script>
-<script src="assets/js/main.js?v=4" defer></script>
-<script src="assets/js/deck.js?v=6" defer></script>
+<script src="../assets/projects-data.js?v=7"></script>
+<script src="../assets/decks-data.js?v=5"></script>
+<script src="../assets/js/lenis.min.js?v=4"></script>
+<script src="../assets/js/main.js?v=4" defer></script>
 </body>
 </html>

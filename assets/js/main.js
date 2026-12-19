@@ -81,7 +81,7 @@
   const layer = document.querySelector('[data-trail]');
   if (area && layer && !reduceMotion) {
     // newest project first: images come from assets/projects-data.js, sorted by date (descending)
-    const srcs = (window.PROJECTS || []).slice().sort((a, b) => String(b.date).localeCompare(String(a.date))).flatMap(p => p.trail || []);
+    const srcs = (window.PROJECTS || []).slice().sort((a, b) => String(b.date).localeCompare(String(a.date))).flatMap(p => (p.trail || []).map(t => (document.documentElement.dataset.root || '') + t));
     srcs.forEach(src => { const i = new Image(); i.src = src; });   // preload
     let idx = 0, last = null;
     const GAP = 110;      // px the cursor must travel before the next image appears
@@ -127,7 +127,7 @@ window.initDeckPreviews = () => {
     card.dataset.pv = 1;
     const d = D.find(x => x.slug === card.dataset.deck), img = card.querySelector('.ph img');
     if (!d || !d.preview || !img) return;
-    const orig = img.getAttribute('src'), frames = d.preview; let t = null, loaded = false;
+    const ROOT = document.documentElement.dataset.root || '', orig = img.getAttribute('src'), frames = d.preview.map(f => ROOT + f); let t = null, loaded = false;
     const load = () => { if (loaded) return; loaded = true; frames.forEach(f => { new Image().src = f; }); };
     if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => { if (es[0].isIntersecting) { load(); io.disconnect(); } }, { rootMargin: '300px' }); io.observe(card); }
     card.addEventListener('pointerenter', e => {
