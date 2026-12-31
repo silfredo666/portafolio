@@ -283,6 +283,15 @@ button,input,select,textarea{font:inherit;color:inherit}
 }
 @media (prefers-reduced-motion:reduce){.dscroll i{animation:none}}
 
+/* text selection in the site red */
+::selection{background:var(--red);color:#fff}
+::-moz-selection{background:var(--red);color:#fff}
+/* project: stacked images + previous project */
+.pr-stack{flex:var(--ar) 1 0;aspect-ratio:var(--ar);min-width:0;display:flex;flex-direction:column;gap:clamp(6px,.7vw,10px)}
+.pr-row .pr-stack figure{flex:1 1 0;min-height:0;aspect-ratio:auto}
+.pr-prev{padding:clamp(70px,9vw,130px) var(--gut) 0}
+.pr-prev .h3{margin-bottom:28px}
+@media (max-width:700px){.pr-stack{flex:none;width:100%;aspect-ratio:auto}.pr-row .pr-stack figure{flex:none;aspect-ratio:var(--ar)}}
   </style>
 </head>
 <body>
@@ -326,6 +335,13 @@ button,input,select,textarea{font:inherit;color:inherit}
     <div class="pr-row"><figure style="--ar:1.7778"><video src="../assets/projects/vanillin-supreme-off-the-record/22.mp4" poster="../assets/projects/vanillin-supreme-off-the-record/22-poster.jpg" width="1920" height="1080" autoplay muted loop playsinline preload="metadata" aria-label="Vanillin Supreme _ Off the Record — Campaign, animation"></video></figure></div>
   </div>
 </main>
+
+<!-- ============ PREVIOUS PROJECT ============ -->
+<section class="pr-prev">
+  <h2 class="h3">Previous project</h2>
+  <div class="grid"><article class="card card--wide reveal"><a class="stretch" href="../projects/harsus-estudio-de-tatuaje.html" aria-label="Open the Harsus _ Estudio de Tatuaje project"></a><div class="ph"><img src="../assets/projects/harsus-estudio-de-tatuaje/cover.jpg" alt="Harsus _ Estudio de Tatuaje — Branding project" loading="lazy"></div>
+      <div class="meta"><span class="num">001</span><h3>Harsus _ Estudio de Tatuaje</h3><span class="cap kind">Branding</span></div></article></div>
+</section>
 
 <!-- ============ CTA ============ -->
 <section class="cta">
