@@ -48,3 +48,9 @@ Each project has a page `projects/<slug>.html` and its images in `assets/project
 Home list and the Home mouse trail are all ordered by that date, newest first, so a new project shows up first by itself.
 To add one: add its images, an entry in `assets/projects-data.js` with its date, and its page (copy an existing
 `projects/<slug>.html`); add the page to `sitemap.xml`.
+
+## Languages (EN / ESP)
+
+The HTML is written in English. `assets/i18n-es.js` holds the Spanish version: each line is `"exact English text": "texto en español"`.
+`assets/i18n.js` switches the page when someone presses EN or ESP (the choice is remembered). If a text has no Spanish line it
+stays in English, so after adding or editing any text, add its Spanish line (the key must match the English text exactly).
